@@ -1,7 +1,7 @@
 Documentation for using this repository on Kiwi.
 
 # Python
-We recommend just not dealing with the system Python environment at all. As of 7/14/2018, `pip` seems to be broken in a strange way.  We recommend using [miniconda](https://conda.io/miniconda.html) to setup a local Python environment for your user. 
+We recommend just not dealing with the system Python environment at all. As of 7/14/2018, `pip` seems to be broken in a strange way.  There are two recommended workaround. One is to use the shared Python environment setup by Lenny in `/usr/local`, this is the simplest option, but makes it trickier to customize your environment (because it is shared across multiple Kiwi users). A slightly less easy version is to use [miniconda](https://conda.io/miniconda.html) to setup a local Python environment for your user.  Instructions for both options are found below.
 
 ## Miniconda (local)
 Download and run the installation script
