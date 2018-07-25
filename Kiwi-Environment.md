@@ -51,3 +51,12 @@ This is a strange bug where we cannot import a module from Python's standard lib
 ```shell
 export PYTHONPATH=/usr/local/temp-python-filecmp-workaround:$PYTHONPATH
 ```
+
+# CAD Tools
+Run these commands and add them to your shell configuration file such as `.bashrc`
+```
+source /cad/modules/tcl/init/bash  # Change this based on your shell
+module load base
+module load genesis2
+module load incisive
+```
