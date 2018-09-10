@@ -86,4 +86,4 @@ Install the latest version of magma
 
 ### Using pip
 
-    ❯ sudo pip install --upgrade bit_vector fault pycoreir
+    ❯ sudo pip install --upgrade bit_vector fault pycoreir cosa
