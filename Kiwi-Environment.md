@@ -68,7 +68,7 @@ This describes the mechanism for updating `magma`. The steps should be identical
 
 Clone the repo if you don't already have it
 
-    ❯ git clone git@github.com:phanrahan/magma.git
+    ❯ git clone https://github.com/phanrahan/magma.git
 
 Navigate to your copy of the clone, checkout master, and pull the latest
 version
