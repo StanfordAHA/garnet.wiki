@@ -64,7 +64,7 @@ module load incisive
 ## Updating Python Dependencies
 
 ### From source
-This describes the mechanism for updating `magma`. The steps should be identical for other Python packages that are installed from source (e.g. `mantle` and `loam`). For packages that are not installed by source (e.g. `bit_vector`, `fault`, `pycoreir`), you should use `pip` instead.
+This describes the mechanism for updating `magma`. The steps should be identical for other Python packages that are installed from source (e.g. `mantle` and `loam`). For packages that are not installed by source (e.g. `bit_vector`, `fault`, `pycoreir`), you should use `pip` instead (see next section).
 
 Clone the repo if you don't already have it
 
