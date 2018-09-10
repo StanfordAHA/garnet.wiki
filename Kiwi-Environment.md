@@ -62,6 +62,8 @@ module load incisive
 ```
 
 ## Updating Python Dependencies
+
+### From source
 This describes the mechanism for updating `magma`. The steps should be identical for other Python packages that are installed from source (e.g. `mantle` and `loam`). For packages that are not installed by source (e.g. `bit_vector`, `fault`, `pycoreir`), you should use `pip` instead.
 
 Clone the repo if you don't already have it
@@ -80,4 +82,8 @@ Ensure you're using the system installed, miniconda python
 
 Install the latest version of magma
 
-    ❯ python setup.py install
+    ❯ sudo python setup.py install
+
+### Using pip
+
+    ❯ sudo pip install --upgrade bit_vector fault pycoreir
