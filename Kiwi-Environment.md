@@ -40,7 +40,7 @@ export PATH="/usr/local/miniconda3/bin:$PATH"
 ```
 
 To verify you have configured your path appropriately, you should see 
-```
+```shell
 ❯ which python
 /usr/local/miniconda3/bin/python
 ❯ python
