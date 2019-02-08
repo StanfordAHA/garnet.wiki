@@ -39,6 +39,18 @@ Lenny has setup a shared Python environment based on miniconda. To use it, run t
 export PATH="/usr/local/miniconda3/bin:$PATH"
 ```
 
+To verify you have configured your path appropriately, you should see 
+```
+❯ which python
+/usr/local/miniconda3/bin/python
+❯ python
+Python 3.7.2 (default, Dec 29 2018, 06:19:36)
+[GCC 7.3.0] :: Anaconda, Inc. on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> exit()
+
+```
+
 ## Known Issues
 If you see
 ```
