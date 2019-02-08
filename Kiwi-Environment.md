@@ -73,29 +73,13 @@ module load genesis2
 module load incisive
 ```
 
-## Updating Python Dependencies
+# Updating Python Dependencies
+Make sure you're using the system installed miniconda environment
 
-### From source
-This describes the mechanism for updating `magma`. The steps should be identical for other Python packages that are installed from source (e.g. `mantle` and `loam`). For packages that are not installed by source (e.g. `bit_vector`, `fault`, `pycoreir`), you should use `pip` instead (see next section).
+    ❯ which pip
+    /usr/local/miniconda3/bin/pip
+    ❯ sudo pip install --upgrade bit_vector fault pycoreir cosa magma-lang mantle
 
-Clone the repo if you don't already have it
+You can also install a specific version using the `==` specifier
 
-    ❯ git clone https://github.com/phanrahan/magma.git
-
-Navigate to your copy of the clone, checkout master, and pull the latest
-version
-
-    ❯ git checkout master && git pull
-
-Ensure you're using the system installed, miniconda python
-
-    ❯ which python
-    /usr/local/miniconda3/bin/python
-
-Install the latest version of magma
-
-    ❯ sudo python setup.py install
-
-### Using pip
-
-    ❯ sudo pip install --upgrade bit_vector fault pycoreir cosa
+    ❯ sudo pip install fault==1.0.3
