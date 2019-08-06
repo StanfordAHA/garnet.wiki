@@ -1,68 +1,20 @@
 Documentation for using this repository on Kiwi.
 
 # Python
-We recommend just not dealing with the system Python environment at all. As of 7/14/2018, `pip` seems to be broken in a strange way.  There are two recommended workaround. One is to use the shared Python environment setup by Lenny in `/usr/local`, this is the simplest option, but makes it trickier to customize your environment (because it is shared across multiple Kiwi users). A slightly less easy version is to use [miniconda](https://conda.io/miniconda.html) to setup a local Python environment for your user.  Instructions for both options are found below.
-
-## Miniconda (local)
-Download and run the installation script
-```bash
-$ wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
-$ bash Miniconda3-latest-Linux-x86_64.sh
-```
-
-Follow the prompts to install Miniconda and add Python to your PATH:
+Kiwi comes with the latest Python 3.7. To create your own virtual environment, simply do
 
 ```
-...
-Please, press ENTER to continue
->>> [ENTER]
-...
-<scroll down>
-...
-Do you accept the license terms? [yes|no]
-[no] >>> yes
-...
-   - Press ENTER to confirm the location
-   - Press CRTL-C to abort the installation
-   - Or specify a different location below
-
-[/Users/yourusername/miniconda3] >>> [ENTER]
-...
-Do you wish the installer to prepend the Miniconda3 install location
-to PATH in your /Users/yourusername/.bash_profile ? [yes|no]
-[yes] >>> yes
+python3.7 -m virtualenv env
 ```
 
-## Miniconda (shared)
-Lenny has setup a shared Python environment based on miniconda. To use it, run the following command and add it to your shell configuration file (e.g. `.bashrc` if you're using bash). This has the benefit of maintaining a shared Python environment across project members. However, to customize the installation (e.g. using experimental versions of packages), you'll need to use a conda environment or virtual environment.
-```shell
-export PATH="/usr/local/miniconda3/bin:$PATH"
-```
-
-To verify you have configured your path appropriately, you should see 
-```shell
-❯ which python
-/usr/local/miniconda3/bin/python
-❯ python
-Python 3.7.2 (default, Dec 29 2018, 06:19:36)
-[GCC 7.3.0] :: Anaconda, Inc. on linux
-Type "help", "copyright", "credits" or "license" for more information.
->>> exit()
+where ``env`` is the name for your virtual environment. To activate the virtual environment,
+simply do
 
 ```
-
-## Known Issues
-If you see
-```
->   import filecmp
-E   ModuleNotFoundError: No module named 'filecmp'
+source env/bin/activate
 ```
 
-This is a strange bug where we cannot import a module from Python's standard library. For now, one workaround is to explicitly add this directory to your path which contains a copy of `filecmp.py` downloaded from the Python repository (https://raw.githubusercontent.com/python/cpython/master/Lib/filecmp.py).
-
-```shell
-export PYTHONPATH=/usr/local/temp-python-filecmp-workaround:$PYTHONPATH
-```
+To deactivate, you can type ``deactivate`` in the command line.
 
 # CAD Tools
 Run these commands and add them to your shell configuration file such as `.bashrc`
@@ -74,12 +26,17 @@ module load incisive
 ```
 
 # Updating Python Dependencies
-Make sure you're using the system installed miniconda environment
-
-    ❯ which pip
-    /usr/local/miniconda3/bin/pip
-    ❯ sudo pip install --upgrade bit_vector fault pycoreir cosa magma-lang mantle
+Make sure you've activated your virtual environment
+```
+$ which pip
+    /nobackupkiwi/keyi/AHA/garnet/env/bin/pip
+```
+You can then directly upgrade packages using `pip`
+```
+$ pip install --upgrade coreir
+```
 
 You can also install a specific version using the `==` specifier
-
-    ❯ sudo pip install fault==1.0.3
+```
+$ pip install fault==1.0.3
+```
