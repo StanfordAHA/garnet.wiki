@@ -2,13 +2,14 @@ Documentation for using this repository on Kiwi.
 
 # GOOD LUCK
 
-The information on this page has been heavily deprecated over the last couple of years. The chances that you can successfully run garnet on kiwi is quite small. Nowadays we pretty much only build garnet in a carefully constructed docker environment. For details see https://github.com/StanfordAHA/aha/blob/master/Dockerfile.
+The information on this page has been heavily deprecated over the last couple of years. The chances that you can successfully run garnet on kiwi (without using a docker container) is quite small. Nowadays we pretty much only build garnet in a carefully constructed docker environment. For details see https://github.com/StanfordAHA/aha/blob/master/Dockerfile.
 
 # Python
-Kiwi comes with the latest Python 3.7. To create your own virtual environment, simply do
+
+Kiwi comes with the latest Python 3. To create your own virtual environment, simply do
 
 ```
-python3.7 -m virtualenv env
+python3 -m virtualenv env
 ```
 
 where ``env`` is the name for your virtual environment. To activate the virtual environment,
@@ -19,7 +20,7 @@ source env/bin/activate
 ```
 
 To deactivate, you can type ``deactivate`` in the command line.
-
+</s>
 # CAD Tools
 Run these commands and add them to your shell configuration file such as `.bashrc`
 ```
