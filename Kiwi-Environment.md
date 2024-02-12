@@ -1,5 +1,9 @@
 Documentation for using this repository on Kiwi.
 
+# GOOD LUCK
+
+The information on this page has been heavily deprecated over the last couple of years. The chances that you can successfully run garnet on kiwi is quite small. Nowadays we pretty much only build garnet in a carefully constructed docker environment. For details see https://github.com/StanfordAHA/aha/blob/master/Dockerfile.
+
 # Python
 Kiwi comes with the latest Python 3.7. To create your own virtual environment, simply do
 
